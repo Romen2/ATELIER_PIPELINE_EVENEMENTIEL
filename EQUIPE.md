@@ -6,7 +6,7 @@
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
-| @LOGIN_API | API | <nom prénom> |
+| @hibatp82 | API | AQZIZ Hiba |
 | @emmabraz | Worker | BRAZDACOSTA-RAMOS |
 | @ludivinemchd | Plateforme | Michaud Ludivine |
 | @Romen2 | CI & Ops | ROYCE REMINGTON Romen |
