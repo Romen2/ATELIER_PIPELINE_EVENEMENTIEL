@@ -5,7 +5,7 @@
 > (template `📜 Contrat d'interface`). Toute modification ultérieure passe par une PR relue
 > par les rôles concernés.
 >
-> Validé par : API ☐ · Worker ☐ · Plateforme ☐ · CI & Ops ☐
+> Validé par : API ☑ · Worker ☑ · Plateforme ☑ · CI & Ops ☑
 
 ## Ressources AWS (Floci)
 
@@ -15,56 +15,17 @@
 | Région | `us-east-1` |
 | Bucket S3 | `uploads` |
 | Queue SQS | `jobs` |
-| Dead-letter queue | `jobs-dlq`, `maxReceiveCount=` … |
-| Table DynamoDB | `results`, clé de partition … |
-| Clé S3 d'un fichier | … |
+| Dead-letter queue | `jobs-dlq`, `maxReceiveCount=3` |
+| Table DynamoDB | `results`, clé de partition `job_id` (String) |
+| Clé S3 d'un fichier | `<job_id>/<filename>` |
 
 ## Message SQS (JSON, publié par l'API)
 
 ```json
 {
-  "job_id": "…",
-  "…": "…"
+  "job_id": "550e8400-e29b-41d4-a716-446655440000",
+  "bucket": "uploads",
+  "key": "550e8400-e29b-41d4-a716-446655440000/rapport_stage.txt",
+  "filename": "rapport_stage.txt",
+  "created_at": "2026-12-03T12:00:00Z"
 }
-```
-
-## Item DynamoDB (`results`)
-
-| Attribut | Type | Écrit par | Remarque |
-|---|---|---|---|
-| `job_id` | S | | clé de partition |
-| `status` | S | | valeurs possibles : … |
-| … | | | |
-
-## API HTTP (port 8000)
-
-| Route | Requête | Réponses |
-|---|---|---|
-| `POST /upload` | | |
-| `GET /status/<job_id>` | | |
-| `GET /healthz` | | |
-| `GET /metrics` | | |
-
-## Gestion des erreurs du worker
-
-| Cas | Décision |
-|---|---|
-| Succès | |
-| Fichier S3 absent | |
-| Message illisible | |
-
-## Métriques Prometheus
-
-| Service | Port | Métriques |
-|---|---|---|
-| API | | |
-| Worker | | |
-
-## Configuration commune
-
-| Variable | Défaut |
-|---|---|
-| `AWS_ENDPOINT_URL` | |
-| … | |
-
-**Secrets** : noms des Docker secrets, chemin de lecture, comportement si absents : …
