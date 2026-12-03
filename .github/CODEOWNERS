@@ -6,7 +6,7 @@
 /api/                    @LOGIN_API
 
 # Rôle 2 — Worker
-/worker/                 @LOGIN_WORKER
+/worker/                 @emmabraz
 
 # Rôle 3 — Plateforme
 /infra/                  @LOGIN_INFRA
@@ -18,7 +18,6 @@
 /observability/          @Romen2
 
 # Fichiers communs : toute l'équipe
-/docs/                   @LOGIN_API @LOGIN_WORKER @LOGIN_INFRA @Romen2
-/tests/                  @LOGIN_API @LOGIN_WORKER @LOGIN_INFRA @Romen2
-
-/RENDU.md                @LOGIN_API @LOGIN_WORKER @LOGIN_INFRA @Romen2
+/docs/                   @LOGIN_API @emmabraz @LOGIN_INFRA @Romen2
+/tests/                  @LOGIN_API @emmabraz @LOGIN_INFRA @Romen2
+/RENDU.md                @LOGIN_API @emmabraz @LOGIN_INFRA @Romen2
