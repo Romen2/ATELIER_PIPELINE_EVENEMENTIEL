@@ -9,15 +9,15 @@
 /worker/                 @emmabraz
 
 # Rôle 3 — Plateforme
-/infra/                  @LOGIN_INFRA
-/compose.yml             @LOGIN_INFRA
-/stack.yml               @LOGIN_INFRA
+/infra/                  @ludivinemchd
+/compose.yml             @ludivinemchd
+/stack.yml               @ludivinemchd
 
 # Rôle 4 — CI & Ops
 /.github/workflows/      @Romen2
 /observability/          @Romen2
 
 # Fichiers communs : toute l'équipe
-/docs/                   @LOGIN_API @emmabraz @LOGIN_INFRA @Romen2
-/tests/                  @LOGIN_API @emmabraz @LOGIN_INFRA @Romen2
-/RENDU.md                @LOGIN_API @emmabraz @LOGIN_INFRA @Romen2
+/docs/                   @LOGIN_API @emmabraz @ludivinemchd @Romen2
+/tests/                  @LOGIN_API @emmabraz @ludivinemchd @Romen2
+/RENDU.md                @LOGIN_API @emmabraz @ludivinemchd @Romen2
