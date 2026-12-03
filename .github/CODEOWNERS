@@ -6,7 +6,7 @@
 /api/                    @LOGIN_API
 
 # Rôle 2 — Worker
-/worker/                 @LOGIN_WORKER
+/worker/                 @emmabraz
 
 # Rôle 3 — Plateforme
 /infra/                  @ludivinemchd
@@ -14,10 +14,10 @@
 /stack.yml               @ludivinemchd
 
 # Rôle 4 — CI & Ops
-/.github/workflows/      @LOGIN_OPS
-/observability/          @LOGIN_OPS
+/.github/workflows/      @Romen2
+/observability/          @Romen2
 
 # Fichiers communs : toute l'équipe
-/docs/                   @LOGIN_API @LOGIN_WORKER @ludivinemchd @LOGIN_OPS
-/tests/                  @LOGIN_API @LOGIN_WORKER @ludivinemchd @LOGIN_OPS
-/RENDU.md                @LOGIN_API @LOGIN_WORKER @ludivinemchd @LOGIN_OPS
+/docs/                   @LOGIN_API @emmabraz @ludivinemchd @Romen2
+/tests/                  @LOGIN_API @emmabraz @ludivinemchd @Romen2
+/RENDU.md                @LOGIN_API @emmabraz @ludivinemchd @Romen2
