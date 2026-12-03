@@ -3,7 +3,7 @@
 # Équipe de 3 : la même personne remplace @LOGIN_INFRA et @LOGIN_OPS.
 
 # Rôle 1 — API
-/api/                    @LOGIN_API
+/api/                    @hibatp82
 
 # Rôle 2 — Worker
 /worker/                 @emmabraz
@@ -18,6 +18,6 @@
 /observability/          @Romen2
 
 # Fichiers communs : toute l'équipe
-/docs/                   @LOGIN_API @emmabraz @ludivinemchd @Romen2
-/tests/                  @LOGIN_API @emmabraz @ludivinemchd @Romen2
-/RENDU.md                @LOGIN_API @emmabraz @ludivinemchd @Romen2
+/docs/                   @hibatp82  @emmabraz @ludivinemchd @Romen2
+/tests/                  @hibatp82 @emmabraz @ludivinemchd @Romen2
+/RENDU.md                @hibatp82 @emmabraz @ludivinemchd @Romen2
