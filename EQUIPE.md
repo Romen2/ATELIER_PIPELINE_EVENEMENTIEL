@@ -1,15 +1,15 @@
 # 👥 Équipe
 
-**Nom de l'équipe** : <nom de l'équipe>
+**Nom de l'équipe** : Dutch
 
-**Dépôt** : https://github.com/<owner>/<repo>
+**Dépôt** : https://github.com/Romen2/ATELIER_PIPELINE_EVENEMENTIEL
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
 | @LOGIN_API | API | <nom prénom> |
 | @emmabraz | Worker | BRAZDACOSTA-RAMOS |
 | @LOGIN_INFRA | Plateforme | <nom prénom> |
-| @LOGIN_OPS | CI & Ops | <nom prénom> |
+| @Romen2 | CI & Ops | ROYCE REMINGTON Romen |
 
 <!--
 Règles :
