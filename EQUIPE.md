@@ -8,7 +8,7 @@
 |---|---|---|
 | @LOGIN_API | API | <nom prénom> |
 | @emmabraz | Worker | BRAZDACOSTA-RAMOS |
-| @LOGIN_INFRA | Plateforme | <nom prénom> |
+| @ludivinemchd | Plateforme | Michaud Ludivine |
 | @Romen2 | CI & Ops | ROYCE REMINGTON Romen |
 
 <!--
